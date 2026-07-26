@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^powershell -NoProfile -Command \"Write-Output 'HELLO'; Get-Location; Get-ChildItem -Name \\| Sort-Object\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
