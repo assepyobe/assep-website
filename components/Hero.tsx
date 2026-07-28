@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { ShieldCheck, Sparkles } from "lucide-react";
 
@@ -11,22 +12,44 @@ export default function Hero() {
           transition={{ duration: 0.8 }}
           className="space-y-8"
         >
-          <div className="inline-flex items-center gap-3 rounded-full bg-brand-100 px-4 py-2 text-sm font-semibold text-brand-800 shadow-soft">
-            <Sparkles className="h-4 w-4" />
-            Transforming teacher development and national education pathways.
-          </div>
+          <div className="rounded-2xl border border-green-200 bg-green-50 p-6 shadow-xl hover:shadow-2xl transition-all duration-300">
+  <div className="inline-flex items-center gap-2 rounded-full bg-green-700 px-3 py-1 text-xs font-bold uppercase tracking-wider text-white">
+    <Sparkles className="h-4 w-4" />
+    Official Website (Beta)
+  </div>
+
+  <p className="mt-4 text-base text-slate-700">
+    Welcome to the official website of the
+    <strong> ACADEMIC SUPPORT AND SKILL ENHANCEMENT PROGRAMME (ASSEP)</strong>
+  </p>
+
+  <p className="mt-2 text-sm text-slate-600">
+    This website is currently under active development and was unveiled during
+    the 2026 ASSEP / 1 Million Teachers Graduation Ceremony. Additional
+    programmes, resources and services will be added soon.
+  </p>
+    </div>
           <div>
-            <p className="text-sm uppercase tracking-[0.32em] text-slate-500">
-              National education advancement
-            </p>
-            <h1 className="mt-4 max-w-3xl text-5xl font-bold tracking-tight text-slate-950 sm:text-6xl">
-              Build stronger schools with modern leadership, learning, and community impact.
-            </h1>
+            <p className="text-sm uppercase tracking-[0.25em] text-brand-700 font-semibold">
+  Academic Support and Skill Enhancement Programme (ASSEP)
+</p>
+            <h1 className="mt-4 max-w-4xl text-5xl font-bold tracking-tight text-slate-950 sm:text-6xl">
+  ASSEP YOBE STATE CHAPTER
+</h1>
+
+<p className="mt-5 max-w-3xl text-xl font-medium leading-8 text-brand-700">
+  Empowering educators, strengthening science education, and building a future
+  of innovation, collaboration, and professional excellence across Yobe State.
+</p>
           </div>
           <div className="space-y-6 text-lg leading-8 text-slate-700">
             <p>
-              A central platform for ASSEP transformation, designed to support educators, leaders, and partners with clear program experience, accountability, and growth pathways.
-            </p>
+  Welcome to the official website of the <strong>Academic Support and Skill
+  Enhancement Programme (ASSEP), Yobe State Chapter.</strong> Our mission is to
+  improve the quality of science education through teacher capacity building,
+  collaboration, innovation, mentorship, and sustainable partnerships that
+  positively impact schools and communities across Yobe State.
+</p>
           </div>
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
             <a
@@ -42,12 +65,40 @@ export default function Hero() {
               View resources
             </a>
           </div>
+          <div className="mt-12">
+  <p className="mb-6 text-sm font-bold uppercase tracking-[0.3em] text-slate-500">
+    Strategic Partners
+  </p>
+
+  <div className="flex flex-wrap items-center gap-10">
+    <Image
+      src="/images/assep-logo.png"
+      alt="ASSEP Logo"
+      width={170}
+      height={70}
+    />
+
+    <Image
+      src="/images/1mt-logo.png"
+      alt="1 Million Teachers"
+      width={190}
+      height={70}
+    />
+
+    <Image
+      src="/images/nedc-logo.png"
+      alt="North East Development Commission"
+      width={95}
+      height={95}
+    />
+  </div>
+</div>
         </motion.div>
         <motion.div
           initial={{ opacity: 0, x: 24 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8, delay: 0.1 }}
-          className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-soft"
+          className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-xl hover:shadow-2xl transition-all duration-300"
         >
           <div className="flex items-center justify-between gap-4 rounded-3xl bg-brand-900/5 p-6">
             <div>
@@ -63,11 +114,11 @@ export default function Hero() {
             </div>
           </div>
           <div className="mt-8 space-y-4 text-sm text-slate-600">
-            <div className="rounded-3xl bg-slate-50 p-5">
+            <div className="rounded-3xl bg-slate-50 p-5 shadow-lg hover:shadow-xl transition-all duration-300">
               <p className="font-semibold text-slate-900">Leadership development</p>
               <p>Design, measure, and grow leadership talent within schools and communities.</p>
             </div>
-            <div className="rounded-3xl bg-slate-50 p-5">
+            <div className="rounded-3xl bg-slate-50 p-5 shadow-lg hover:shadow-xl transition-all duration-300">
               <p className="font-semibold text-slate-900">Teacher engagement</p>
               <p>Support professional learning with clear milestones and classroom impact.</p>
             </div>
